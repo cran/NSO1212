@@ -2,13 +2,22 @@
 % Please edit documentation in R/NSO1212-package.r
 \docType{package}
 \name{NSO1212}
+\alias{NSO1212-package}
 \alias{NSO1212}
 \title{National Statistical Office of Mongolia's Open Data API Handler}
 \description{
-National Statistical Office of Mongolia (NSO) is the national statistical service and an organization of Mongolian government. NSO provides open access and official data via its open-data API. The package NSO1212 has functions for accessing the API service. The functions are compatible with the API v2.0 and get data-sets or its detailed information from the API.
+The National Statistical Office of Mongolia (NSO) is the national statistical service and an organization of the Mongolian government. NSO distributes data sets freely available for open access via its API. NSO1212 is an R package that contains functions for effortlessly accessing such data through NSO’s API. Importing data with the package has an advantage in filtering and tidying data for further processing and analysis. The functions are compatible with the API v1.0 and get data sets and detailed information from the API.
 }
 \references{
-\url{http://opendata.1212.mn/en/doc}
+\url{https://www.1212.mn/en/data-base/open-data}
+}
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/makhgal-ganbold/NSO1212}
+  \item Report bugs at \url{https://github.com/makhgal-ganbold/NSO1212/issues}
+}
+
 }
 \author{
 Makhgal Ganbold, National University of Mongolia
